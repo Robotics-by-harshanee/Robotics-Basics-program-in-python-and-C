@@ -1,0 +1,14 @@
+include <stdio.h>
+
+int main() {
+    int distance;
+    printf("Enter distance (cm): ");
+    scanf("%d", &distance);
+
+    if (distance < 15)
+        printf("Turning right\n");
+    else
+        printf("Moving forward\n");
+
+    return 0;
+}
